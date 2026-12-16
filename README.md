@@ -1,6 +1,6 @@
 # Hammerstark
 
-Static website for Hammerstark.at.
+Static website for Hammerstark.at
 
 ## Deploy with GitHub Pages
 
